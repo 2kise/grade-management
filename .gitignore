@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# 가상환경
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 앱 생성 출력물 (HTML 보고서, CSV)
+성적_보고서/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
